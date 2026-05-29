@@ -1,0 +1,6 @@
+{
+  "name": "TOEFL ITP Prep",
+  "description": "Aplikasi belajar dan kuis TOEFL ITP Structure & Written Expression terstruktur dengan modul, tips jitu, pembahasan mendalam, dan statistik kemajuan latihan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
